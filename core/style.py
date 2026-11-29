@@ -436,6 +436,11 @@ BUILTIN_STYLES: list[Style] = [
     Style(name="Wireframe", face_mode="wireframe",
           background=(1.0, 1.0, 1.0), sky=False),
     Style(name="X-ray", xray=True),
+    # The working look with the hidden faces and edges shown as the
+    # see-through grid (Camera ▸ Hidden Geometry), so they can be picked
+    # and unhidden: the style remembers the scene's switch (#1218).
+    Style(name="Hidden Geometry",
+          modeling_visibility={"show_hidden_geometry": True}),
 ]
 
 

@@ -2617,6 +2617,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "将屏幕上的视图保存为供 CAD 使用的二维线图，并去除隐藏线。",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "将屏幕上的视图按所选宽度保存为 PNG 或 JPG 图片。",
  "See-through faces, so the edges behind them show.": "面半透明，可看到其后方的边。",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "以透明网格显示隐藏面和边的模型，便于选择或取消隐藏。",
  "Select everything: edges, faces, groups and dimensions.": "选择全部：边、面、组和尺寸。",
  "Select what is not selected, and drop what is.": "选择未选中的内容，并取消已选中的内容。",
  "Show again everything that is hidden.": "重新显示所有隐藏的内容。",

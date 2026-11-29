@@ -2466,6 +2466,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Αποθηκεύστε την προβολή της οθόνης ως δισδιάστατο γραμμικό σχέδιο για CAD, χωρίς τις κρυμμένες γραμμές.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Αποθηκεύστε την προβολή στην οθόνη ως εικόνα PNG ή JPG στο πλάτος που επιλέγετε.",
  "See-through faces, so the edges behind them show.": "Οι έδρες εμφανίζονται διαφανείς ώστε να φαίνονται οι ακμές που βρίσκονται πίσω τους.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Το μοντέλο με τις κρυφές όψεις και ακμές του ως διαφανές πλέγμα, για να τις επιλέξετε ή να τις εμφανίσετε ξανά.",
  "Select everything: edges, faces, groups and dimensions.": "Επιλέξτε όλες τις ακμές, έδρες, ομάδες και διαστάσεις.",
  "Select what is not selected, and drop what is.": "Επιλέξτε ό,τι δεν είναι επιλεγμένο και αποεπιλέξτε ό,τι είναι.",
  "Show again everything that is hidden.": "Δείξε ξανά όλα τα κρυμμένα.",

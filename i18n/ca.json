@@ -2745,6 +2745,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Desa la vista en pantalla com un dibuix 2D de línies per a CAD, sense les línies ocultes.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Desa la vista en pantalla com a imatge PNG o JPG amb l'amplada que triïs.",
  "See-through faces, so the edges behind them show.": "Cares transparents, perquè es vegin les arestes de darrere.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "El model amb les cares i arestes ocultes mostrades com una quadrícula transparent, per seleccionar-les o tornar-les a mostrar.",
  "Select everything: edges, faces, groups and dimensions.": "Selecciona-ho tot: arestes, cares, grups i cotes.",
  "Select what is not selected, and drop what is.": "Selecciona el que no està seleccionat i desselecciona el que sí.",
  "Show again everything that is hidden.": "Torna a mostrar tot el que està amagat.",

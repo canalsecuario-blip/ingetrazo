@@ -2466,6 +2466,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Сачувај поглед са екрана као 2D линијски цртеж за CAD, са уклоњеним скривеним линијама.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Сачувај поглед са екрана као PNG или JPG слику у ширини коју изаберете.",
  "See-through faces, so the edges behind them show.": "Површи су провидне да би се виделе ивице иза њих.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Модел са скривеним странама и ивицама приказаним као провидна мрежа, да бисте их изабрали или поново приказали.",
  "Select everything: edges, faces, groups and dimensions.": "Изаберите све ивице, површи, групе и коте.",
  "Select what is not selected, and drop what is.": "Изаберите оно што није изабрано, а одбаците оно што је.",
  "Show again everything that is hidden.": "Поново прикажи све што је скривено.",

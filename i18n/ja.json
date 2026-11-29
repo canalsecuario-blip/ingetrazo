@@ -2591,6 +2591,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "画面上のビューを、隠線を除去した CAD 用の 2D 線画として保存します。",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "画面上のビューを、指定した幅の PNG または JPG 画像として保存します。",
  "See-through faces, so the edges behind them show.": "面を透過表示し、背後のエッジを見せます。",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "非表示の面とエッジを透過グリッドで表示したモデル。選択したり再表示したりできます。",
  "Select everything: edges, faces, groups and dimensions.": "エッジ・面・グループ・寸法をすべて選択します。",
  "Select what is not selected, and drop what is.": "未選択の対象を選択し、選択済みの対象を解除します。",
  "Show again everything that is hidden.": "非表示のものをすべて再表示します。",

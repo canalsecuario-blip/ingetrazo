@@ -2605,6 +2605,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "ບັນທຶກມຸມມອງເທິງໜ້າຈໍເປັນຮູບແຕ້ມເສັ້ນ 2 ມິຕິ ສຳລັບ CAD, ໂດຍລຶບເສັ້ນທີ່ເຊື່ອງຢູ່ອອກ.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "ບັນທຶກມຸມມອງເທິງໜ້າຈໍເປັນຮູບພາບ PNG ຫຼື JPG ຕາມຄວາມກວ້າງທີ່ທ່ານເລືອກ.",
  "See-through faces, so the edges behind them show.": "ໜ້າພື້ນຜິວແບບໂປ່ງໃສ, ເພື່ອໃຫ້ມອງເຫັນຂອບເສັ້ນທີ່ຢູ່ທາງຫຼັງ.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "ແບບຈຳລອງທີ່ສະແດງໜ້າ ແລະ ຂອບທີ່ເຊື່ອງໄວ້ເປັນຕາໜ່າງໂປ່ງໃສ ເພື່ອເລືອກ ຫຼື ສະແດງຄືນ.",
  "Select everything: edges, faces, groups and dimensions.": "ເລືອກທຸກຢ່າງ: ຂອບເສັ້ນ, ໜ້າພື້ນຜິວ, ກຸ່ມ ແລະ ເສັ້ນບອກຂະໜາດ.",
  "Select what is not selected, and drop what is.": "ເລືອກສ່ວນທີ່ບໍ່ໄດ້ເລືອກ, ແລະ ຍົກເລີກການເລືອກສ່ວນທີ່ເລືອກໄວ້.",
  "Show again everything that is hidden.": "ສະແດງທຸກສິ່ງທີ່ຖືກເຊື່ອງໄວ້ຄືນໃໝ່.",

@@ -2605,6 +2605,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Lưu chế độ xem trên màn hình dưới dạng bản vẽ đường 2D cho CAD, đã loại bỏ các đường ẩn.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Lưu chế độ xem trên màn hình dưới dạng ảnh PNG hoặc JPG ở độ rộng bạn chọn.",
  "See-through faces, so the edges behind them show.": "Các mặt có thể nhìn xuyên qua nên các cạnh phía sau chúng hiển thị rõ ràng.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Mô hình với các mặt và cạnh bị ẩn hiển thị dưới dạng lưới trong suốt, để chọn hoặc hiện lại chúng.",
  "Select everything: edges, faces, groups and dimensions.": "Chọn mọi thứ: cạnh, mặt, nhóm và kích thước.",
  "Select what is not selected, and drop what is.": "Chọn những gì không được chọn và bỏ những gì được chọn.",
  "Show again everything that is hidden.": "Hiển thị lại mọi thứ bị ẩn.",

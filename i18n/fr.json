@@ -2616,6 +2616,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Enregistre la vue à l'écran sous forme de dessin au trait 2D pour la CAO, lignes cachées supprimées.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Enregistre la vue à l'écran en image PNG ou JPG à la largeur de votre choix.",
  "See-through faces, so the edges behind them show.": "Faces transparentes, pour voir les arêtes qui se trouvent derrière.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Le modèle avec ses faces et arêtes masquées affichées en grille transparente, pour les sélectionner ou les réafficher.",
  "Select everything: edges, faces, groups and dimensions.": "Sélectionne tout : arêtes, faces, groupes et cotes.",
  "Select what is not selected, and drop what is.": "Sélectionne ce qui ne l'est pas, et désélectionne ce qui l'est.",
  "Show again everything that is hidden.": "Réaffiche tout ce qui est masqué.",
