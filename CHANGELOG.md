@@ -6,6 +6,10 @@ follow [SemVer](https://semver.org).
 
 ## [Unreleased]
 
+### Añadido
+
+- **Estilo «Geometría oculta»** en Cámara ▸ Estilo: el aspecto de trabajo con las caras y aristas ocultas a la vista como retícula transparente, para seleccionarlas o volver a mostrarlas.
+
 ## [0.6.4.2] — 2026-11-29
 
 **Motor más rápido.** Las operaciones más pesadas del motor de topología pasan a Rust, con un resultado idéntico al del motor Python, y dibujar y empujar en modelos grandes va varias veces más rápido. Además llegan arrastrar componentes a la vista, componentes dinámicos, matrices vivas, nubes de puntos, selección a lazo, cuadrícula de dibujo, imagen y fondo 360°, exportación a USD e informe del modelo, cinco idiomas nuevos y más de 70 PRs de la comunidad.

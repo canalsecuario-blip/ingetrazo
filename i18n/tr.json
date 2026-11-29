@@ -2466,6 +2466,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Ekrandaki görünümü gizli çizgiler kaldırılmış 2B CAD çizgileri olarak kaydet.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Ekrandaki görünümü seçtiğiniz genişlikte PNG veya JPG olarak kaydet.",
  "See-through faces, so the edges behind them show.": "Arkadaki kenarların da görülebilmesi için yarı saydam yüzler.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Gizli yüzleri ve kenarları saydam bir ızgara olarak gösterilen model; seçmek veya yeniden göstermek için.",
  "Select everything: edges, faces, groups and dimensions.": "Her şeyi seç: kenarlar, yüzler, gruplar ve ölçüler.",
  "Select what is not selected, and drop what is.": "Seçilmeyenleri seç, seçilmiş olanları bırak.",
  "Show again everything that is hidden.": "Gizlenmiş tüm öğeleri yeniden göster.",

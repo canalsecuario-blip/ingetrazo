@@ -2618,6 +2618,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Сохранить текущий вид как 2D-чертеж линиями для CAD, без скрытых линий.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Сохранить текущий вид как изображение PNG или JPG выбранной ширины.",
  "See-through faces, so the edges behind them show.": "Прозрачные грани, чтобы были видны ребра за ними.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Модель со скрытыми гранями и рёбрами в виде прозрачной сетки, чтобы их можно было выбрать или снова показать.",
  "Select everything: edges, faces, groups and dimensions.": "Выделить всё: ребра, грани, группы и размеры.",
  "Select what is not selected, and drop what is.": "Выделить невыделенное и снять выделение с выделенного.",
  "Show again everything that is hidden.": "Снова показать всё скрытое.",

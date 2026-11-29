@@ -2627,6 +2627,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Salva la vista sullo schermo come disegno 2D a linee per il CAD, senza le linee nascoste.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Salva la vista sullo schermo come immagine PNG o JPG alla larghezza che scegli.",
  "See-through faces, so the edges behind them show.": "Facce trasparenti, così si vedono gli spigoli dietro.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Il modello con le facce e gli spigoli nascosti mostrati come una griglia trasparente, per selezionarli o mostrarli di nuovo.",
  "Select everything: edges, faces, groups and dimensions.": "Seleziona ogni cosa: spigoli, facce, gruppi e quote.",
  "Select what is not selected, and drop what is.": "Seleziona ciò che non è selezionato e deseleziona ciò che lo è.",
  "Show again everything that is hidden.": "Mostra di nuovo tutto ciò che è nascosto.",

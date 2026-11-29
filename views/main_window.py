@@ -129,6 +129,8 @@ _STYLE_TIPS = {
                   "materials.",
     "Wireframe": "Only the edges: the faces are not drawn.",
     "X-ray": "See-through faces, so the edges behind them show.",
+    "Hidden Geometry": "The model with its hidden faces and edges shown "
+                       "as a see-through grid, to select or unhide them.",
 }
 _SAVE_TIP = ("Save the document — the model and every sheet — to its .igz "
              "file.")

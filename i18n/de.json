@@ -2614,6 +2614,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Die Bildschirmansicht als 2D-Linienzeichnung für CAD speichern, mit entfernten verdeckten Linien.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Die Bildschirmansicht als PNG- oder JPG-Bild in der gewählten Breite speichern.",
  "See-through faces, so the edges behind them show.": "Durchsichtige Flächen, sodass die Kanten dahinter sichtbar sind.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Das Modell mit seinen ausgeblendeten Flächen und Kanten als durchsichtiges Raster, um sie auszuwählen oder wieder einzublenden.",
  "Select everything: edges, faces, groups and dimensions.": "Alles auswählen: Kanten, Flächen, Gruppen und Bemaßungen.",
  "Select what is not selected, and drop what is.": "Nicht Ausgewähltes auswählen und Ausgewähltes abwählen.",
  "Show again everything that is hidden.": "Alles Ausgeblendete wieder anzeigen.",

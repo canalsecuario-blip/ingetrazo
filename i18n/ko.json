@@ -2604,6 +2604,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "화면의 뷰를 숨은선을 제거한 CAD용 2D 선 도면으로 저장합니다.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "화면의 뷰를 원하는 너비의 PNG 또는 JPG 그림으로 저장합니다.",
  "See-through faces, so the edges behind them show.": "면을 투명하게 해 뒤쪽 모서리가 보이게 합니다.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "숨긴 면과 모서리를 투명한 격자로 표시한 모델로, 선택하거나 다시 표시할 수 있습니다.",
  "Select everything: edges, faces, groups and dimensions.": "모서리, 면, 그룹, 치수를 모두 선택합니다.",
  "Select what is not selected, and drop what is.": "선택되지 않은 것을 선택하고, 선택된 것은 해제합니다.",
  "Show again everything that is hidden.": "숨긴 모든 것을 다시 표시합니다.",

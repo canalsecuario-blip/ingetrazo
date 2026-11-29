@@ -2466,6 +2466,7 @@
  "Save the view on screen as a 2D line drawing for CAD, with the hidden lines removed.": "Pantailaren ikuspegia CADrako 2D lerro-marrazketa gisa gordetzen du, ezkutuko lerrorik gabe.",
  "Save the view on screen as a PNG or JPG picture at the width you choose.": "Pantailaren ikuspegia PNG edo JPG irudi gisa gordetzen du nahi duzun zabalerarekin.",
  "See-through faces, so the edges behind them show.": "Aurpegi gardenak, atzean dauden ertzak ikus daitezen.",
+ "The model with its hidden faces and edges shown as a see-through grid, to select or unhide them.": "Eredua, ezkutuko aurpegiak eta ertzak sare garden gisa erakutsita, hautatzeko edo berriro erakusteko.",
  "Select everything: edges, faces, groups and dimensions.": "Hautatu dena: ertzak, aurpegiak, taldeak eta neurriak.",
  "Select what is not selected, and drop what is.": "Hautatu hautatuta ez dagoena eta desautatu hautatuta dagoena.",
  "Show again everything that is hidden.": "Ezkutatuta dagoen guztia berriro bistaratzen du.",
